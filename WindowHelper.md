@@ -141,7 +141,10 @@ choices = ['Option 1', 'Option 2', ['Quitter', 'close']]
 ***
 
 ## Ajouter des éléments à une page
+_à venir_
 
 ## Ajouter un menu
+_à venir_
 
 ## Les fichiers template
+_à venir_

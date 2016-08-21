@@ -4,3 +4,5 @@ Ce programme vous permet d'animer vos soirées entre amis en utilisant les manet
 * Devinez l'image
 * Blind Test
 et encore d'autres à venir !
+
+Pour lancer le jeu, exécuter _WiiQuizz.py_

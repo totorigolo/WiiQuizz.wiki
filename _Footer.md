@@ -1,4 +1,4 @@
 # Développeurs
 
-*totorigolo
-*bdvllrs
+* totorigolo
+* bdvllrs

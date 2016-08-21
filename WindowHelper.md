@@ -19,8 +19,8 @@ La méthode ``open_window`` est appelée automatiquement lors de la création de
 Vous pouvez créer une page sans avoir à l'afficher. Pour créer une page, appeler la méthode `new_page(title, width=None, height=None, label=None, bg=None)`
 * _title_ est le titre de la page (ce qui sera affiché sur le haut de la fenêtre)
 * _width_ et _height_ sont les dimensions de la page (par défaut celle de la fenêtre ouverte)
-* label est le label de la page (voir section __Les labels__)
-* bg est la couleur de font de la page (noir par défaut)
+* _label_ est le label de la page (voir section __Les labels__)
+* _bg_ est la couleur de font de la page (noir par défaut)
 
 ```python
 win.new_page('Page 1', label='page_1', 'white')
@@ -92,6 +92,35 @@ Les ressources que l'on peut ajouter sont :
 * Les **cercles** (`new_circle(color, radius, border, label=None, add_to_page=False)`)
 * Le **remplissage d'une page** (`new_fill(color, label=None, add_to_page=False)`)
 * Un **son ou musique** (`new_sound(url, label=None, add_to_page=False)`)
-* Un **menu** (`new_menu(choices, label=None, add_to_page=False)`) ; voir la section __Ajouter un menu__ pour plus de précision.
+* Un **menu** (`new_menu(choices, label=None, add_to_page=False)`)
 
 Les ressources ajoutés à l'aide des méthodes affichées ne sont pas encrés à une page données mais juste ajoutés en tant que ressources générale. Pour ajouter un élément à une page, utiliser la méthode `add` que l'on verra dans la section **Ajouter des éléments à une page**.
+
+### Le paramètre _color_
+Le paramètre _color_ doit systématiquement être le label d'une couleur déjà créée avec la méthode `new_color` (voir la section **Ajouter des couleurs** pour plus de précision sur le sujet).
+
+### Le paramètre _font_
+Le paramètre _font_ doit également être le label d'une police de caractère précédemment ajoutée avec la méthode `new_font` (voir la méthode **Ajouter une police de caractère** pour plus de précision sur le sujet).
+
+## Le paramètre _alpha_ (`new_img`)
+Si l'image utilise la transparence, passer le paramètre à `True`.
+
+### Ajouter un menu
+`WindowHelper` permet d'ajouter des menus (voir la section **Ajouter un menu** pour plus d'information). Le paramètre _choices_ est un tableau des différentes options demandées.
+
+Exemple de tableau : 
+```python
+choices = ['Option 1', 'Option 2', 'Option 3']
+```
+Les choix seront numérotés de 0 à 2 dans ce cas là (voit la section **Ajouter un menu** pour plus de détails).
+
+On peut cependant ajouter une fonction de callback pour certains choix, ou même utiliser une fonction de WindowHelper comme callback. Pour cela, au lieu de donner `'Option 3'` pour la troisième option, donner un tableau : 
+
+`['Option 3', callback_function, param1, param2, ...]` 
+
+pour renseigner un callback. Si callback_function est une chaîne de caractère, elle fera appelle à une méthode de WindowHelper.
+
+Voilà comment ajouter un bouton pour fermer la fenêtre dans les choix : 
+```python
+choices = ['Option 1', 'Option 2', ['Quitter', 'close']]
+```

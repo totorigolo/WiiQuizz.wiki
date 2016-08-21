@@ -144,6 +144,7 @@ On peut déterminer le nombre de fois qu'un élément pourra être affiché sur 
 win.nb_use(win.new_rect('blue', 0), 1)
 ```
 Créera un rectangle qui ne pourra s'afficher qu'une fois.
+Cette méthode renvoie le label de l'élément qu'elle vient de modifier.
 
 ***
 

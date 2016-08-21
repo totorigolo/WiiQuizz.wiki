@@ -182,7 +182,32 @@ win.add('id_rectangle', [x, width], [y, height])
 ```
 
 ## Ajouter un menu
-_à venir_
+Pour ajouter un menu, ajouter la méthode `add_menu(label, x='centered', y='centered', before_fun=None, after_fun=None, opt=None, vars=None, page=None)`.
+
+* _label_ est le label du menu
+* _x_ et _y_ sont les coordonnées du menu
+* _before_fun_ est une fonction appelée avant la boucle d'événement, elle prend quatre paramètres _pg_ l'objet pygame, _win_ l'objet `WindowHelper`, _vars_ les variables passées à la méthode `add_menu` et _menu_ les choix données par la méthode `new_menu` : `before_fun(pg, win, vars, menu)`
+* _after_fun_ est une fonction appelée après la boucle d'événement (elle prend les mêmes paramètres que la fonction _before_fun_).
+* _opt_ des options d'affichages que l'on verra en détail ci-dessous
+* _vars_ des variables quelconques à faire passer aux fonctions _before_fun_ et _after_fun_.
+
+### Les options
+Le dictionnaire d'option vaut par défaut : 
+```python
+options = {
+    "font": "default",
+    "color": "white",
+    "border": None,
+    "font_active": "default",
+    "color_active": "white",
+    "border_active": None,
+    "margin": 20
+}
+```
+
+* _font_, _color_ et _border_ sont consécutivement, la police du texte du menu, la couleur et la couleur du surlignage du texte
+* _font_active_, _color_active_ et _border_active_ sont ceux lorsque l'option du menu est sélectionné
+* _margin_ est l'espace ajouté entre chaque option.
 
 ## Les fichiers *template*
 Pour simplifier (encore !) la création de page, WindowHelper possède une méthode `import_template(filename, opt=None)` qui permet d'importer un fichier servant de modèle. 

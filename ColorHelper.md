@@ -1,6 +1,22 @@
 `ColorHelper.py` est le helper de couleur utilisé par `WindowHelper.py` pour gérer les couleurs.
+
+Pour créer une nouvelle couleur, vous pouvez donner le code rgb en paramètre : 
+```python
+color = ColorHelper((12, 45, 785))
+```
+
+ou par le nom d'une couleur (liste des couleurs disponibles plus bas)
+```python
+color = ColorHelper('blue')
+```
+
+Pour ajouter la transparence, vous pouvez ajouter un deuxième paramètre compris entre 0 et 1.
+
+ColorHelper possède quelques méthodes utile comme : 
+* `lighten(val)` qui éclaircit la couleur de la valeur donnée
+* `darken(val)` qui assombrit la couleur.
  
-Il supporte par défaut les couleurs suivantes : 
+Les couleurs disponibles sont : 
 * black
 * white
 * red

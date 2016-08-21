@@ -176,7 +176,7 @@ Voici les autres mots-clé disponibles :
 * `#bg: white` définit la couleur de fond comme blanche.
 * `#title: Ceci est un titre` définit le titre de la fenêtre.
 
-Pour donner le lien des images, on a utilisé les raccourcis IMG_FOLDER. Ce raccourcis peut-être modifié par le paramètre _opt_ donné en option à la fonction `import_template`.
+Pour donner le lien des images, on a utilisé les raccourcis IMG_FOLDER. Ce raccourci peut-être modifié par le paramètre _opt_ donné en option à la fonction `import_template`.
 
 Par défaut, voici ce que _opt_ vaut : 
 ```python

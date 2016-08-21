@@ -141,7 +141,31 @@ choices = ['Option 1', 'Option 2', ['Quitter', 'close']]
 ***
 
 ## Ajouter des éléments à une page
-_à venir_
+Pour ajouter un élément à une page (sauf les menus), simplement appeler la méthode `add(label, x='centered', y='centered', page=None)`.
+* _label_ est l'identifiant de l'élément à ajouter
+* _x_ et _y_ sont les coordonnées de l'élément à ajouter
+* _page_ est l'identifiant de la page sur lequel on ajoute l'élément.
+
+### Les coordonnées de l'élément à ajouter
+Les coordonnées peuvent être de simples valeurs numériques ((0, 0) étant le coin haut-gauche) mais aussi une chaîne de caractère contenant les raccourcis suivants pouvant être combinés par des symboles mathématiques : 
+* `top` : haut de la page
+* `left` : côté gauche de la page
+* `right` : largeur de la page
+* `bottom` : hauteur de la page
+* `x_center` : milieu de la largeur
+* `y_center` : milieu de la hauteur
+* `self_width` : largeur de l'élément courant
+* `self_height` : hauteur de l'élément courant.
+
+Exemple : 
+```python
+self.win.add('label_of_a_text', 'x_center - self_width/2', 'y_center - self_height/2')
+```
+Centrera l'élément au milieu de la page. Bien sur, vous pouvez plus simplement faire : 
+```python
+self.win.add('label_of_a_text', 'centered', 'centered')
+```
+Ce qui donnera le même résultat.
 
 ## Ajouter un menu
 _à venir_

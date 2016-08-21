@@ -5,4 +5,4 @@ Ce programme vous permet d'animer vos soirées entre amis en utilisant les manet
 * Blind Test
 et encore d'autres à venir !
 
-Pour lancer le jeu, exécuter _WiiQuizz.py_
+Pour lancer le jeu, exécuter `WiiQuizz.py`

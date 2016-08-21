@@ -55,4 +55,23 @@ Il supporte par défaut les couleurs suivantes :
 * wheat
 * oldlace
 * floralwhite
-*
+* darkgoldenrod
+* goldenrod
+* cornsilk
+* gold
+* lemonchiffon
+* khaki
+* palegoldenrod
+* darkkhaki
+* ivory
+* beige
+* lightyellow
+* lightgoldenrodyellow
+* olive
+* olivedrab
+* yellowgreen
+* darkolivegreen
+* greenyellow
+* chartreuse
+* lawngreen
+*sage

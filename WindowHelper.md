@@ -138,6 +138,13 @@ Voilà comment ajouter un bouton pour fermer la fenêtre dans les choix :
 choices = ['Option 1', 'Option 2', ['Quitter', 'close']]
 ```
 
+### Ajouter un élément éphémère
+On peut déterminer le nombre de fois qu'un élément pourra être affiché sur une page avant de s'auto-détruire (dans un nuage de fumé) avec la méthode `nb_use(label, num=1)` (par défaut, l'utilisation de cette méthode définira le nombre d'utilisation possible à 1) : 
+```python
+win.nb_use(win.new_rect('blue', 0), 1)
+```
+Créera un rectangle qui ne pourra s'afficher qu'une fois.
+
 ***
 
 ## Ajouter des éléments à une page

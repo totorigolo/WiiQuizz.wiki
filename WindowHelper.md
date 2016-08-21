@@ -19,7 +19,7 @@ La méthode ``open_window`` est appelée automatiquement lors de la création de
 Vous pouvez créer une page sans avoir à l'afficher. Pour créer une page, appeler la méthode `new_page(title, width=None, height=None, label=None, bg=None)`
 * _title_ est le titre de la page (ce qui sera affiché sur le haut de la fenêtre)
 * _width_ et _height_ sont les dimensions de la page (par défaut celle de la fenêtre ouverte)
-* _label_ est le label de la page (voir section __Les labels__)
+* _label_ est le label de la page (voir section __[Les labels](https://github.com/totorigolo/WiiQuizz/wiki/WindowHelper#les-labels)__)
 * _bg_ est la couleur de font de la page (noir par défaut)
 
 ```python
@@ -27,7 +27,7 @@ win.new_page('Page 1', label='page_1', 'white')
 ```
 la méthode `new_page` accepte comme paramètre de couleur différentes possibilités : 
 * le nom d'une couleur supportée par `ColorHelper` (un objet `ColorHelper` sera automatiquement créé)
-* le label d'une couleur ajoutée précédement avec la méthode `new_color` (voir la section __Ajouter des couleurs__)
+* le label d'une couleur ajoutée précédement avec la méthode `new_color` (voir la section __[Ajouter des couleurs](https://github.com/totorigolo/WiiQuizz/wiki/WindowHelper#ajouter-des-couleurs)__)
 * le code rgb sous forme d'un tuple
 * un objet ColorHelper.
 
@@ -107,25 +107,25 @@ Les ressources que l'on peut ajouter sont :
 #### Un menu
 `new_menu(choices, label=None, add_to_page=False)`
 
-Les ressources ajoutés à l'aide des méthodes affichées ne sont pas encrés à une page données mais juste ajoutés en tant que ressources générale. Pour ajouter un élément à une page, utiliser la méthode `add` que l'on verra dans la section **Ajouter des éléments à une page**.
+Les ressources ajoutés à l'aide des méthodes affichées ne sont pas encrés à une page données mais juste ajoutés en tant que ressources générale. Pour ajouter un élément à une page, utiliser la méthode `add` que l'on verra dans la section **[Ajouter des éléments à une page](https://github.com/totorigolo/WiiQuizz/wiki/WindowHelper#ajouter-des-%C3%A9l%C3%A9ments-%C3%A0-une-page)**.
 
 ### Le paramètre _color_
-Le paramètre _color_ doit systématiquement être le label d'une couleur déjà créée avec la méthode `new_color` (voir la section **Ajouter des couleurs** pour plus de précision sur le sujet).
+Le paramètre _color_ doit systématiquement être le label d'une couleur déjà créée avec la méthode `new_color` (voir la section **[Ajouter des couleurs](https://github.com/totorigolo/WiiQuizz/wiki/WindowHelper#ajouter-des-couleurs)** pour plus de précision sur le sujet).
 
 ### Le paramètre _font_
-Le paramètre _font_ doit également être le label d'une police de caractère précédemment ajoutée avec la méthode `new_font` (voir la méthode **Ajouter une police de caractère** pour plus de précision sur le sujet).
+Le paramètre _font_ doit également être le label d'une police de caractère précédemment ajoutée avec la méthode `new_font` (voir la méthode **[Ajouter une police de caractère](https://github.com/totorigolo/WiiQuizz/wiki/WindowHelper#ajouter-une-police-de-caract%C3%A8re)** pour plus de précision sur le sujet).
 
 ### Le paramètre _alpha_ (`new_img`)
 Si l'image utilise la transparence, passer le paramètre à `True`.
 
 ### Ajouter un menu
-`WindowHelper` permet d'ajouter des menus (voir la section **Ajouter un menu** pour plus d'information). Le paramètre _choices_ est un tableau des différentes options demandées.
+`WindowHelper` permet d'ajouter des menus (voir la section **[Les menus](https://github.com/totorigolo/WiiQuizz/wiki/WindowHelper#les-menus)** pour plus d'information). Le paramètre _choices_ est un tableau des différentes options demandées.
 
 Exemple de tableau : 
 ```python
 choices = ['Option 1', 'Option 2', 'Option 3']
 ```
-Les choix seront numérotés de 0 à 2 dans ce cas là (voit la section **Ajouter un menu** pour plus de détails).
+Les choix seront numérotés de 0 à 2 dans ce cas là (voit la section **[Les menus](https://github.com/totorigolo/WiiQuizz/wiki/WindowHelper#les-menus)** pour plus de détails).
 
 On peut cependant ajouter une fonction de callback pour certains choix, ou même utiliser une fonction de WindowHelper comme callback. Pour cela, au lieu de donner `'Option 3'` pour la troisième option, donner un tableau : 
 
@@ -181,7 +181,7 @@ Les rectangles ayant besoin de plus d'information pour les placer sur une page (
 win.add('id_rectangle', [x, width], [y, height])
 ```
 
-## Ajouter un menu
+## Les menus
 Pour ajouter un menu, ajouter la méthode `add_menu(label, x='centered', y='centered', before_fun=None, after_fun=None, opt=None, vars=None, page=None)`.
 
 * _label_ est le label du menu
@@ -230,7 +230,7 @@ id_img(x_center, (y_center - 10)/2)
 id_img_2(50, 50)
 ```
 
-Il est important de voir que seuls les longs textes de `text` prennent des guillemets ! De plus, les raccourcis "top", "left", "right", "bottom", "x_center", "y_center", "self_width" et "self_height" (voir la section **Ajouter des éléments à une page** pour plus de détails) sont disponibles lors du placement des ressources sur la page, on peut même faire un peu de maths !
+Il est important de voir que seuls les longs textes de `text` prennent des guillemets ! De plus, les raccourcis "top", "left", "right", "bottom", "x_center", "y_center", "self_width" et "self_height" (voir la section **[Ajouter des éléments à une page](https://github.com/totorigolo/WiiQuizz/wiki/WindowHelper#ajouter-des-%C3%A9l%C3%A9ments-%C3%A0-une-page)** pour plus de détails) sont disponibles lors du placement des ressources sur la page, on peut même faire un peu de maths !
 
 Remarquez deux mots-clés principaux (il en existe en fait cinq que l'on verra plus loin) précédés d'un `#`. Ils servent à délimiter les deux modes principaux de WindowHelper : ajouter une ressource (mot-clé `#def`) ou placer une ressource sur la page (mot-clé `#placing`). 
 

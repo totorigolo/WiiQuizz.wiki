@@ -11,7 +11,7 @@ Pour ouvrir une nouvelle fenêtre, utiliser la méthode `open_window(width=None,
 win.open_window(900, 600)
 ```
 
-Par défaut, _width_ et _height_ valent 500px.
+Par défaut, _width_ et _height_ valent 500px et resizable vaut `True`.
 
 La méthode ``open_window`` est appelée automatiquement lors de la création de votre première page si elle n'a pas été appelée.
 

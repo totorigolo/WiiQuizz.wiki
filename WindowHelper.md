@@ -86,13 +86,26 @@ win.new_font('Arial', 30, 'police_de_test', opt)
 
 ## Les ressources
 Les ressources que l'on peut ajouter sont : 
-* Les **textes** (`new_text(text, font, color, label=None, add_to_page=False)`)
-* Les **images** (`new_img(url, alpha=False, label=None, add_to_page=False)`)
-* Les **rectangles** (`new_rect(color, border, label=None, add_to_page=False)`)
-* Les **cercles** (`new_circle(color, radius, border, label=None, add_to_page=False)`)
-* Le **remplissage d'une page** (`new_fill(color, label=None, add_to_page=False)`)
-* Un **son ou musique** (`new_sound(url, label=None, add_to_page=False)`)
-* Un **menu** (`new_menu(choices, label=None, add_to_page=False)`)
+#### Les textes
+`new_text(text, font, color, label=None, add_to_page=False)`
+
+#### Les images
+`new_img(url, alpha=False, label=None, add_to_page=False)`
+
+#### Les rectangles
+`new_rect(color, border, label=None, add_to_page=False)`
+
+#### Les cercles
+`new_circle(color, radius, border, label=None, add_to_page=False)`
+
+#### Le remplissage d'une page
+`new_fill(color, label=None, add_to_page=False)`
+
+#### Un son ou musique
+`new_sound(url, label=None, add_to_page=False)`
+
+#### Un menu
+`new_menu(choices, label=None, add_to_page=False)`
 
 Les ressources ajoutés à l'aide des méthodes affichées ne sont pas encrés à une page données mais juste ajoutés en tant que ressources générale. Pour ajouter un élément à une page, utiliser la méthode `add` que l'on verra dans la section **Ajouter des éléments à une page**.
 

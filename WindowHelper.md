@@ -102,7 +102,7 @@ Le paramètre _color_ doit systématiquement être le label d'une couleur déjà
 ### Le paramètre _font_
 Le paramètre _font_ doit également être le label d'une police de caractère précédemment ajoutée avec la méthode `new_font` (voir la méthode **Ajouter une police de caractère** pour plus de précision sur le sujet).
 
-## Le paramètre _alpha_ (`new_img`)
+### Le paramètre _alpha_ (`new_img`)
 Si l'image utilise la transparence, passer le paramètre à `True`.
 
 ### Ajouter un menu

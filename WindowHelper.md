@@ -213,7 +213,7 @@ options = {
 Pour simplifier (encore !) la création de page, WindowHelper possède une méthode `import_template(filename, opt=None)` qui permet d'importer un fichier servant de modèle. 
 
 ### Créer un fichier *template*
-Habituellement, les fichiers *template* possèdent l'extension `.skt` pour _skeleton_ (le fichier représente le squelette de la page).
+Les fichiers *template* possèdent l'extension `.skt` pour _skeleton_ (le fichier représente le squelette de la page).
 
 Voici un fichier skeleton typique : 
 ```ini

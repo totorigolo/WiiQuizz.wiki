@@ -245,8 +245,8 @@ Pour donner le lien des images, on a utilisé les raccourcis IMG_FOLDER. Ce racc
 Par défaut, voici ce que _opt_ vaut : 
 ```python
 opt = {
-    'IMG_FOLDER': os.path.abspath('../res'),
-    'SKT_FOLDER': os.path.abspath('../templates')
+    'IMG_FOLDER': os.path.abspath('./res'),
+    'SKT_FOLDER': os.path.abspath('./templates')
 }
 ```
 

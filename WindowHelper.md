@@ -255,3 +255,11 @@ Pour importer le fichier `template.skt` dans le dossier `templates` du projet :
 ```python
 win.import_template('template')
 ```
+
+### #def
+Vous pouvez définir les mêmes éléments graphiques qu'avec les méthodes (texte, image, rectangle, cercle) ainsi que les polices de caractères et les couleurs.
+```ini
+#def
+color: id_color_red(255, 0, 0)
+font: id_font(Arial, 30)
+```

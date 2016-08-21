@@ -146,5 +146,48 @@ _à venir_
 ## Ajouter un menu
 _à venir_
 
-## Les fichiers template
-_à venir_
+## Les fichiers *template*
+Pour simplifier (encore !) la création de page, WindowHelper possède une méthode `import_template(filename, opt=None)` qui permet d'importer un fichier servant de modèle. 
+
+### Créer un fichier *template*
+Habituellement, les fichiers *template* possèdent l'extension `.skt` pour _skeleton_ (le fichier représente le squelette de la page).
+
+Voici un fichier skeleton typique : 
+```ini
+#def
+text: id_text("Ceci est un message", police_de_test, blue)
+rect: id_rect(blue, 0)
+img: id_img(IMG_FOLDER/image.png)
+img: id_img_2(IMG_FOLDER/image_transparent.png, True)
+
+#placing
+id_text(centered, centered)
+id_rect(left, top, right, bottom)
+id_img(x_center, (y_center - 10)/2)
+id_img_2(50, 50)
+```
+
+Il est important de voir que seuls les longs textes de `text` prennent des guillemets ! De plus, les raccourcis "top", "left", "right", "bottom", "x_center", "y_center", "self_width" et "self_height" (voir la section **Ajouter des éléments à une page** pour plus de détails) sont disponibles lors du placement des ressources sur la page, on peut même faire un peu de maths !
+
+Remarquez deux mots-clés principaux (il en existe en fait cinq que l'on verra plus loin) précédés d'un `#`. Ils servent à délimiter les deux modes principaux de WindowHelper : ajouter une ressource (mot-clé `#def`) ou placer une ressource sur la page (mot-clé `#placing`). 
+
+Voici les autres mots-clé disponibles : 
+* `#page: id_page` permet de définir la page à modifier en question (si non renseigné, la page courante sera modifiée). On peut également préciser les dimensions de la page : `#page: id_page(500x800)`.
+* `#bg: white` définit la couleur de fond comme blanche.
+* `#title: Ceci est un titre` définit le titre de la fenêtre.
+
+Pour donner le lien des images, on a utilisé les raccourcis IMG_FOLDER. Ce raccourcis peut-être modifié par le paramètre _opt_ donné en option à la fonction `import_template`.
+
+Par défaut, voici ce que _opt_ vaut : 
+```python
+opt = {
+    'IMG_FOLDER': os.path.abspath('../res'),
+    'SKT_FOLDER': os.path.abspath('../templates')
+}
+```
+
+On peut d'ailler voir que le dossier dans lequel chercher les templates est défini par l'index 'SKT_FOLDER'.
+Pour importer le fichier `template.skt` dans le dossier `templates` du projet : 
+```python
+win.import_template('template')
+```

@@ -137,3 +137,11 @@ Voilà comment ajouter un bouton pour fermer la fenêtre dans les choix :
 ```python
 choices = ['Option 1', 'Option 2', ['Quitter', 'close']]
 ```
+
+***
+
+## Ajouter des éléments à une page
+
+## Ajouter un menu
+
+## Les fichiers template

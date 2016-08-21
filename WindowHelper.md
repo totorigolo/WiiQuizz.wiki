@@ -229,6 +229,7 @@ id_rect(left, top, right, bottom)
 id_img(x_center, (y_center - 10)/2)
 id_img_2(50, 50)
 ```
+Lorsque l'on place un rectangle, l'ordre des paramètres est x, y, width, height différemment de la méthode add (voir la section [Les rectangles](https://github.com/totorigolo/WiiQuizz/wiki/WindowHelper#les-rectangles-1)).
 
 Il est important de voir que seuls les longs textes de `text` prennent des guillemets ! De plus, les raccourcis "top", "left", "right", "bottom", "x_center", "y_center", "self_width" et "self_height" (voir la section **[Ajouter des éléments à une page](https://github.com/totorigolo/WiiQuizz/wiki/WindowHelper#ajouter-des-%C3%A9l%C3%A9ments-%C3%A0-une-page)** pour plus de détails) sont disponibles lors du placement des ressources sur la page, on peut même faire un peu de maths !
 

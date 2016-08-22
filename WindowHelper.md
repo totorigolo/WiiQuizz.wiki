@@ -36,6 +36,8 @@ Pour changer de page, utiliser la méthode `go_to(label)` qui prend le label de 
 win.go_to('page_1')
 ```
 
+Pour rafraîchir la page, utiliser la méthode `refresh()`.
+
 ## Les labels
 Les labels sont utilisés pour identifier les éléments que ce soit une couleur, une page, une police de caractère, un texte, ...
 
@@ -180,6 +182,11 @@ Les rectangles ayant besoin de plus d'information pour les placer sur une page (
 ```python
 win.add('id_rectangle', [x, width], [y, height])
 ```
+
+### Supprimer un/des éléments
+Pour supprimer un élément, appeler la méthode `delete(label, page=None)` qui supprimera la première apparition d'un élément ayant le label `label` sur la page donnée (par défaut la page est la page courante).
+
+Pour supprimer tous les éléments présents sur la page appeler la méthode `dump_elements(page=None)` et votre page sera de nouveau vierge ! (Après avoir appelé la méthode `refresh` bien sur !)
 
 ## Les menus
 Pour ajouter un menu, ajouter la méthode `add_menu(label, x='centered', y='centered', before_fun=None, after_fun=None, opt=None, vars=None, page=None)`.

@@ -1,1 +1,1 @@
-Voir [https://github.com/bdvllrs/windowHelper/wiki/WindowHelper](https://github.com/bdvllrs/windowHelper/wiki/WindowHelper)
+Voir [https://github.com/bdvllrs/windowHelper/wiki/WindowHelper](https://github.com/bdvllrs/windowHelper/wiki/WindowHelper).
